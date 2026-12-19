@@ -1,8 +1,3 @@
-<!-- imported-from-upstream -->
-**Originally created by [@Kaliiiiiiiiii-Vinyzu](https://github.com/Kaliiiiiiiiii-Vinyzu) in [Kaliiiiiiiiii-Vinyzu/patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python).** Imported under the **Apache-2.0** license with the original commit history, license, and credits preserved.
-
----
-
 <h1 align="center">
     🎭 Patchright Python
 </h1>
